@@ -1,0 +1,31 @@
+PRIVACY POLICY
+
+YouTube Clean Embed Extension
+
+Last updated: [Current Date]
+
+INFORMATION WE COLLECT
+This extension does not collect, store, or transmit any personal information or browsing data.
+
+WHAT WE DO WITH YOUR INFORMATION
+Since we do not collect any information, we do not use, store, or share any data.
+
+STORAGE
+All extension settings are stored locally on your device using Chrome's built-in storage API. No data is transmitted to external servers.
+
+THIRD-PARTY SERVICES
+This extension does not integrate with any third-party services or APIs.
+
+DATA SECURITY
+Since no data is collected or transmitted, there are no security risks related to data handling.
+
+CHILDREN'S PRIVACY
+This extension does not collect information from anyone, including children under 13.
+
+CHANGES TO THIS PRIVACY POLICY
+We reserve the right to update this privacy policy. Any changes will be posted on this page.
+
+CONTACT
+If you have any questions about this privacy policy, please contact the developer.
+
+This privacy policy is effective as of the date listed above.

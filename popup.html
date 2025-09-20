@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YouTube Clean Embed</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>YouTube Clean Embed</h1>
+      <p class="subtitle">임베드 플레이어 오버레이 제어</p>
+
+      <div class="controls">
+        <div class="switch-container">
+          <input type="checkbox" id="pause-overlay" class="switch-input" />
+          <label for="pause-overlay" class="switch-label">
+            <span class="switch-slider"></span>
+            <span class="switch-text">Pause Overlay 숨기기</span>
+          </label>
+        </div>
+
+        <div class="switch-container">
+          <input type="checkbox" id="endscreen" class="switch-input" />
+          <label for="endscreen" class="switch-label">
+            <span class="switch-slider"></span>
+            <span class="switch-text">Endscreen 숨기기</span>
+          </label>
+        </div>
+
+        <div class="switch-container">
+          <input type="checkbox" id="ce-element" class="switch-input" />
+          <label for="ce-element" class="switch-label">
+            <span class="switch-slider"></span>
+            <span class="switch-text">추천 카드 숨기기</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="footer">
+        <div class="switch-container">
+          <input type="checkbox" id="toggle-all" class="switch-input" />
+          <label for="toggle-all" class="switch-label">
+            <span class="switch-slider"></span>
+            <span class="switch-text">모든 오버레이 켜기</span>
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
